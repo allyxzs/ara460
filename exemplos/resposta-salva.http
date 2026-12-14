@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Server: nginx/1.25.3
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: *
+Content-Type: application/json

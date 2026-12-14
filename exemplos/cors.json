@@ -1,0 +1,8 @@
+{
+  "Access-Control-Allow-Origin": "https://parceiro.exemplo.com",
+  "Strict-Transport-Security": "max-age=86400",
+  "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Referrer-Policy": "no-referrer"
+}
