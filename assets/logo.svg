@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" role="img" aria-label="ARA 460 Muralha">
+<rect width="820" height="200" fill="#232a42"/>
+<circle cx="742" cy="42" r="20" fill="#e8dcc0"/><circle cx="733" cy="35" r="17" fill="#232a42"/>
+<g fill="#8d8577" stroke="#5d564a" stroke-width="3">
+<rect x="52" y="66" width="86" height="104"/><rect x="682" y="66" width="86" height="104"/>
+<rect x="130" y="96" width="560" height="74"/>
+</g>
+<g fill="#8d8577" stroke="#5d564a" stroke-width="2">
+<rect x="52" y="44" width="20" height="24"/><rect x="85" y="44" width="20" height="24"/><rect x="118" y="44" width="20" height="24"/>
+<rect x="682" y="44" width="20" height="24"/><rect x="715" y="44" width="20" height="24"/><rect x="748" y="44" width="20" height="24"/>
+<rect x="170" y="74" width="24" height="24"/><rect x="240" y="74" width="24" height="24"/><rect x="556" y="74" width="24" height="24"/><rect x="626" y="74" width="24" height="24"/>
+</g>
+<rect x="84" y="92" width="22" height="40" rx="11" fill="#f2c14e"/>
+<rect x="714" y="92" width="22" height="40" rx="11" fill="#f2c14e"/>
+<path d="M 300 96 h 58 v 62 l -29 -14 l -29 14 z" fill="#a03a28"/>
+<path d="M 462 96 h 58 v 62 l -29 -14 l -29 14 z" fill="#3e7d4e"/>
+<path d="M 372 118 h 76 v 34 l -38 22 l -38 -22 z" fill="#31427e" stroke="#c9a227" stroke-width="3"/>
+<text x="410" y="146" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="bold" fill="#f7efdb">66,0</text>
+<text x="410" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="3" fill="#f0e6cf">ARA 460 · MURALHA</text>
+<rect y="170" width="820" height="30" fill="#232d18"/>
+</svg>
