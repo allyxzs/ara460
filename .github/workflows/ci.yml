@@ -1,0 +1,23 @@
+name: ARA 460 Muralha CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Vet e testes
+        run: |
+          go vet ./...
+          go test ./... -count=1 -v
+      - name: Demo determinística
+        run: |
+          chmod +x bin/ara460
+          ./bin/ara460 demo
+          ./bin/ara460 scan exemplos
+      - name: Gráfico byte a byte
+        run: |
+          ./bin/ara460 grafico /tmp/ara460-grafico.svg
+          diff assets/grafico.svg /tmp/ara460-grafico.svg
